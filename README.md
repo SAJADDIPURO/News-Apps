@@ -1,16 +1,25 @@
-# flutter_application_7
+# News App
 
-A new Flutter project.
+A Flutter news reader that pulls headlines from **NewsAPI**. You can browse by category, search articles, save favorites, and switch between light and dark themes.
+
+## Features
+
+- Top headlines by **category** (category chips)
+- **Search** articles
+- Article **detail** page
+- **Favorites**
+- **Light / dark mode** toggle
+- Splash screen
+
+## Tech Stack
+
+Flutter · Dart · GetX (state management & routing) · REST API (NewsAPI.org)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Get a free API key at https://newsapi.org
+2. Run with your key. It is passed at build time and is not stored in the code:
+   ```bash
+   flutter pub get
+   flutter run --dart-define=NEWS_API_KEY=your_newsapi_key
+   ```
